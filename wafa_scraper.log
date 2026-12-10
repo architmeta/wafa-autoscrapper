@@ -35677,3 +35677,19 @@
 2026-12-09 20:08:34,097 - INFO - Found 41 articles with selector div.post-wrap
 2026-12-09 20:08:34,145 - INFO - Page 5: Extracted 41 articles
 2026-12-09 20:09:02,075 - INFO - Saved 36000 articles to wafa_latest_news.csv
+2026-12-10 13:30:17,595 - INFO - Scraping page 1: https://english.wafa.ps/Pages/LastNews?pageNumber=1
+2026-12-10 13:30:18,926 - INFO - Found 44 articles with selector div.post-wrap
+2026-12-10 13:30:18,975 - INFO - Page 1: Extracted 44 articles
+2026-12-10 13:30:18,976 - INFO - Scraping page 2: https://english.wafa.ps/Pages/LastNews?pageNumber=2
+2026-12-10 13:30:20,137 - INFO - Found 44 articles with selector div.post-wrap
+2026-12-10 13:30:20,178 - INFO - Page 2: Extracted 44 articles
+2026-12-10 13:30:20,178 - INFO - Scraping page 3: https://english.wafa.ps/Pages/LastNews?pageNumber=3
+2026-12-10 13:30:20,493 - INFO - Found 44 articles with selector div.post-wrap
+2026-12-10 13:30:20,533 - INFO - Page 3: Extracted 44 articles
+2026-12-10 13:30:20,534 - INFO - Scraping page 4: https://english.wafa.ps/Pages/LastNews?pageNumber=4
+2026-12-10 13:30:21,799 - INFO - Found 44 articles with selector div.post-wrap
+2026-12-10 13:30:21,839 - INFO - Page 4: Extracted 44 articles
+2026-12-10 13:30:21,839 - INFO - Scraping page 5: https://english.wafa.ps/Pages/LastNews?pageNumber=5
+2026-12-10 13:30:22,473 - INFO - Found 44 articles with selector div.post-wrap
+2026-12-10 13:30:22,513 - INFO - Page 5: Extracted 44 articles
+2026-12-10 13:30:43,733 - INFO - Saved 36036 articles to wafa_latest_news.csv
